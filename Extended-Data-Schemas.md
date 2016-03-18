@@ -5,5 +5,7 @@ These formats are called "Extended Data Schemas", this terminology originates fr
 These Extended Data Schemas can be identified by their "namespace".
 
 A few namespaces:
-||||
-|http://extend.bimserver.org/validationreport|||
+
+| Namespace| Description | URL |
+| ------------- | ------------- | ----- | ------ | 
+| http://extend.bimserver.org/validationreport | Validation Report | https://github.com/opensourceBIM/BIMserver-Repository/wiki/Validation-Report |
