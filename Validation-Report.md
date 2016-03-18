@@ -2,7 +2,7 @@
 
 The Validation Report is an [Extended Data Schema](https://github.com/opensourceBIM/BIMserver-Repository/wiki/Extended-Data-Schemas).
 
-Namespace: http://extend.bimserver.org/validationreport
+Namespace of this specification: http://extend.bimserver.org/validationreport
 
 ## Specification
 
