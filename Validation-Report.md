@@ -6,6 +6,7 @@ Namespace: http://extend.bimserver.org/validationreport
 
 ## Specification
 
+The data format must be valid JSON. See the example for now.
 
 ## Example
 ```json
