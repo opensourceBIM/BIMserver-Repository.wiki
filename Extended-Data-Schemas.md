@@ -13,3 +13,4 @@ These Extended Data Schemas can be identified by their "namespace".
 | Namespace| Description | URL |
 | ------------- | ------------- | ----- | ------ | 
 | http://extend.bimserver.org/validationreport | Validation Report | [Validation Report](https://github.com/opensourceBIM/BIMserver-Repository/wiki/Validation-Report) |
+| http://www.buildingsmart-tech.org/specifications/bcf-releases | BCF | |
