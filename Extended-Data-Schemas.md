@@ -14,4 +14,4 @@ These Extended Data Schemas can be identified by their "namespace".
 | ------------- | ------------- | ----- | ------ | 
 | http://extend.bimserver.org/validationreport | Validation Report | [Validation Report](https://github.com/opensourceBIM/BIMserver-Repository/wiki/Validation-Report) |
 | http://www.buildingsmart-tech.org/specifications/bcf-releases | BCF | [BCF](http://www.buildingsmart-tech.org/specifications/bcf-releases) |
-| http://bimserver.org/lodcsv | CSV with LOD (Level Of Detail) information| | [LOD CSV](https://github.com/opensourceBIM/BIMserver-Repository/wiki/LOD-CSV)
+| http://bimserver.org/lodcsv | CSV with LOD (Level Of Detail) information| | [LOD CSV](https://github.com/opensourceBIM/BIMserver-Repository/wiki/LOD-CSV) |
