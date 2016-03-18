@@ -1,6 +1,6 @@
-In order to be able to share data between different BIM software packages a few simple data formats have been created.
+# Validation Report
 
-Validation Report
+The Validation Report is an [Extended Data Schema](https://github.com/opensourceBIM/BIMserver/wiki/Extended-Data-Schema).
 
 Namespace: http://extend.bimserver.org/validationreport
 
