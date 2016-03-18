@@ -218,3 +218,7 @@ The data format must be valid JSON. See the example for now.
 ## Known software using this format
 - [Ifc Validator](https://github.com/opensourceBIM/IfcValidator) writes it's results in this format
 - [BIMvie.ws](https://github.com/opensourceBIM/bimvie.ws) is able to visualize the results as a table.
+
+## TODO
+
+- The "oid" argument is useful, but too BIMserver specific, should maybe be "identifier" and be specified as something that uniquely identifies the object (like a GUID, oid or something else)
