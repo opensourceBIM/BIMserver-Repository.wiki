@@ -8,4 +8,4 @@ A few namespaces:
 
 | Namespace| Description | URL |
 | ------------- | ------------- | ----- | ------ | 
-| http://extend.bimserver.org/validationreport | Validation Report | https://github.com/opensourceBIM/BIMserver-Repository/wiki/Validation-Report |
+| http://extend.bimserver.org/validationreport | Validation Report | [Validation Report](https://github.com/opensourceBIM/BIMserver-Repository/wiki/Validation-Report) |
