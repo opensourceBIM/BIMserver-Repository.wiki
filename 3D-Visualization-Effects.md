@@ -1,4 +1,10 @@
+This schema is meant to be used to give an alternative visualization to a model, without modifying the model itself (and uploading a new revision to BIMserver).
+
+# BIMvie.ws
+
 BIMvie.ws will show a checkbox in the 3D view which will allow the user to turn on/off the alternative visualization.
+
+# Example JSON
 
 Example JSON (result of a clashdetection, some objects will be red, based on their GUIDs):
 ```
@@ -34,6 +40,6 @@ Example JSON (result of a clashdetection, some objects will be red, based on the
 }
 ```
 
-![](https://github.com/opensourceBIM/BIMserver-Repository/blob/master/img/novis.png)
+![Visualization off](https://github.com/opensourceBIM/BIMserver-Repository/blob/master/img/novis.png)
 
-![](https://github.com/opensourceBIM/BIMserver-Repository/blob/master/img/vis.png)
+![Visualization on](https://github.com/opensourceBIM/BIMserver-Repository/blob/master/img/vis.png)
