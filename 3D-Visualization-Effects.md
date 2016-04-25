@@ -33,3 +33,7 @@ Example JSON (result of a clashdetection, some objects will be red, based on the
   ]
 }
 ```
+
+![](https://github.com/opensourceBIM/BIMserver-Repository/blob/master/img/novis.png)
+
+![](https://github.com/opensourceBIM/BIMserver-Repository/blob/master/img/vis.png)
