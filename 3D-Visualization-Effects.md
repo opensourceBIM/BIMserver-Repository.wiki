@@ -1,5 +1,9 @@
 This schema is meant to be used to give an alternative visualization to a model, without modifying the model itself (and uploading a new revision to BIMserver).
 
+# Specs
+
+The unique name for this type of extended data is `3D_VIS_JSON_1.0`
+
 # BIMvie.ws
 
 BIMvie.ws will show a checkbox in the 3D view which will allow the user to turn on/off the alternative visualization.
