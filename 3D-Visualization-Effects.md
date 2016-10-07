@@ -2,7 +2,7 @@ This schema is meant to be used to give an alternative visualization to a model,
 
 # Specs
 
-The unique name for this type of extended data is `3D_VIS_JSON_1.0`
+The visualization info is an [Extended Data Schema](https://github.com/opensourceBIM/BIMserver-Repository/wiki/Extended-Data-Schemas). It's unique name is [`3D_VIS_JSON_1.0`](https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas)
 
 # BIMvie.ws
 
