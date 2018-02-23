@@ -4,4 +4,4 @@ These formats are called "Extended Data Schemas", this terminology originates fr
 
 These Extended Data Schemas can be identified by their name. A lot of extended data schemas refer to already existing versions of standards such as IFC.
 
-[A list of current schemas](https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas)
+[A list of current schemas](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Schemas)
